@@ -49,3 +49,7 @@ Agenda, notas, ajustes e cadastros de rosto e voz ficam em `EDITH\dados`, fora d
 | `guarda.py` | agenda, notas e ajustes |
 
 Na raiz ficam os arquivos da Sexta-Feira, a primeira versão do projeto.
+
+## Licença
+
+[MIT](LICENSE)
