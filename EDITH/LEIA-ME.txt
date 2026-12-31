@@ -1,0 +1,16 @@
+EDITH - assistente de voz para Windows
+
+ABRIR: atalho EDITH na Area de Trabalho. Ela tambem abre com o Windows (Ajustes, Geral).
+FALAR: clique no nucleo, no botao Falar, ou Ctrl+Shift+Espaco. Com "Ouvir sempre", comece com "Edith".
+AGENDA: "marque dentista sexta as 15 horas", "o que tenho amanha", "desmarque dentista".
+NOTAS: "anote ...", "minhas notas", "procure nas notas ...".
+MUSICA: "toque Tempo Perdido" (conecte em Ajustes, Spotify).
+TAREFAS DIFICEIS: peca do seu jeito. Uma IA decide se precisa, outra confere o risco, e o Claude Code faz. "Cancelar tarefa" interrompe.
+SENTINELA: cadastre o rosto em Ajustes, Sentinela. "Desligue a sentinela" pausa.
+JANELA: F11 tela inteira. O X esconde perto do relogio; para desligar, botao direito no icone e Sair.
+
+A pasta EDITH precisa ficar dentro de Sexta-Feira: usa o .venv e a pasta models de la.
+
+edith.pyw janela | tela.py visual | cerebro.py decisoes | entender.py portugues | acoes.py Windows
+voz.py ouvir e falar | transcricao.py escuta precisa | sentinela.py rosto e voz | tarefa.py Claude Code
+nuvem.py IA | spotify.py musica | guarda.py agenda, notas e ajustes | dados/ seus dados

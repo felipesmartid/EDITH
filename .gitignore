@@ -1,0 +1,12 @@
+# ambiente e modelos: grandes e baixáveis
+.venv/
+models/
+modelo.zip
+__pycache__/
+*.pyc
+
+# dados pessoais: agenda, notas, ajustes, registros, rosto e voz
+dados/
+*.bio
+*.log
+.env

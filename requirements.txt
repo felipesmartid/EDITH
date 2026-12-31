@@ -1,0 +1,9 @@
+vosk
+numpy
+sounddevice
+psutil
+requests
+comtypes
+pywin32
+PySide6-Essentials
+opencv-python-headless
